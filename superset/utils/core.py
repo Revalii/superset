@@ -1135,10 +1135,11 @@ def merge_extra_filters(form_data: dict[str, Any]) -> None:  # noqa: C901
     form_data["adhoc_filters"] = adhoc_filters
     merge_extra_form_data(form_data)
     if "extra_filters" in form_data:
-        # __form and __to are special extra_filters that target time
+        # Keys prefixed with `__` (e.g., __time_range, __time_col,
+        # __time_grain) are special extra_filters that target time
         # boundaries. The rest of extra_filters are simple
-        # [column_name in list_of_values]. `__` prefix is there to avoid
-        # potential conflicts with column that would be named `from` or `to`
+        # [column_name in list_of_values]. The `__` prefix avoids
+        # potential conflicts with columns named "from" or "to".
         date_options = {
             "__time_range": "time_range",
             "__time_col": "granularity_sqla",
