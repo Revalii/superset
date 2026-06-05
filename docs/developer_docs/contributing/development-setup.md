@@ -36,10 +36,10 @@ the first few sections - ("Fork & Clone", "docker compose" and "Installing Dev T
 
 ## Fork and Clone
 
-First, [fork the repository on GitHub](https://help.github.com/articles/about-forks/),
-then clone it.
+[Fork the repository on GitHub](https://help.github.com/articles/about-forks/),
+then clone it. This is required if you want to send pull requests.
 
-Second, you can clone the main repository directly, but you won't be able to send pull requests.
+Alternatively, you can clone the main repository directly, but you won't be able to send pull requests.
 
 ```bash
 git clone git@github.com:your-username/superset.git
